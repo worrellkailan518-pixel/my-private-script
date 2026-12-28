@@ -1,2 +1,2 @@
 -- My first Lua script
-print("My script is working!")
+print("Welcome to my script!")
